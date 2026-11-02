@@ -103,9 +103,9 @@ Ci avvaliamo di fornitori terzi di IA. In tal caso:
 A seconda della funzione, i suoi input sono trattati dai seguenti fornitori, che agiscono secondo le nostre istruzioni:
 
 - **OpenAI, L.L.C. (USA)** — analisi di testo e immagini (modelli GPT); trascrizione vocale; risposte vocali (sintesi vocale); generazione di immagini delle ricette
-- **Google LLC (USA)** — estrazione del testo da foto, scontrini ed etichette, riconoscimento di oggetti e lettura dei codici a barre (Cloud Vision)
+- **Google LLC (USA)** — lettura del testo e riconoscimento di articoli o oggetti nelle foto (Cloud Vision)
 
-Calorie e nutrienti non sono prodotti dall'IA. Sono calcolati dai nostri server a partire da banche dati alimentari — **FatSecret** e **Open Food Facts** — che ricevono solo i nomi degli alimenti, mai i dati del suo account. I dati sanitari non vengono mai inviati ad alcun fornitore di IA né a banche dati alimentari. I widget della schermata Home leggono un'istantanea salvata sul dispositivo e non effettuano richieste di rete né di IA.
+Calorie e nutrienti non sono prodotti dall'IA. Sono calcolati dai nostri server a partire da banche dati alimentari — **FatSecret** (nomi degli alimenti o codici a barre), **Open Food Facts** (solo codici a barre) e **USDA FoodData Central** (solo nomi degli alimenti, dal nostro server) — mai i dati del suo account. I dati sanitari non vengono mai inviati ad alcun fornitore di IA né a banche dati alimentari. I widget della schermata Home leggono un'istantanea salvata sul dispositivo e non effettuano richieste di rete né di IA.
 
 Cosa viene inviato: solo i contenuti necessari alla funzione — la foto che acquisisce, l'input vocale che registra, il testo che digita, i nomi dei prodotti pertinenti presenti nelle sue scorte e le preferenze alimentari o allergie che ha impostato, quando la funzione ne ha bisogno per darle una risposta sicura. Non inviamo il nome del suo account, il suo indirizzo e-mail né gli identificatori del suo account. Tutto ciò che digita in una conversazione viene inviato così come lo ha scritto, quindi se comunica il suo nome a Holo esso è trattato come qualsiasi altro messaggio. A ciascun fornitore è contrattualmente vietato usare i suoi contenuti per addestrare i propri modelli ed è tenuto a garantire tutele equivalenti a questa Informativa.
 

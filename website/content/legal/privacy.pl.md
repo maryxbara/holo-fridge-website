@@ -103,9 +103,9 @@ Korzystamy z zewnętrznych dostawców AI. W takim przypadku:
 W zależności od funkcji Twoje dane wejściowe przetwarzają następujący dostawcy, działający zgodnie z naszymi instrukcjami:
 
 - **OpenAI, L.L.C. (USA)** — analiza tekstu i obrazów (modele GPT); transkrypcja głosu; odpowiedzi głosowe (zamiana tekstu na mowę); generowanie obrazów przepisów
-- **Google LLC (USA)** — wyodrębnianie tekstu ze zdjęć, paragonów i etykiet, rozpoznawanie obiektów oraz odczyt kodów kreskowych (Cloud Vision)
+- **Google LLC (USA)** — odczyt tekstu oraz rozpoznawanie przedmiotów lub obiektów na zdjęciach (Cloud Vision)
 
-Kalorie i składniki odżywcze nie są generowane przez AI. Obliczają je nasze serwery na podstawie baz danych o żywności — **FatSecret** i **Open Food Facts** — które otrzymują wyłącznie nazwy produktów, nigdy dane Twojego konta. Dane zdrowotne nigdy nie są wysyłane do żadnego dostawcy AI ani bazy danych o żywności. Widżety na ekranie głównym odczytują migawkę zapisaną na Twoim urządzeniu i nie wykonują żadnych żądań sieciowych ani AI.
+Kalorie i składniki odżywcze nie są generowane przez AI. Obliczają je nasze serwery na podstawie baz danych o żywności — **FatSecret** (nazwy produktów lub kody kreskowe), **Open Food Facts** (wyłącznie kody kreskowe) i **USDA FoodData Central** (wyłącznie nazwy produktów, z naszego serwera) — nigdy dane Twojego konta. Dane zdrowotne nigdy nie są wysyłane do żadnego dostawcy AI ani bazy danych o żywności. Widżety na ekranie głównym odczytują migawkę zapisaną na Twoim urządzeniu i nie wykonują żadnych żądań sieciowych ani AI.
 
 Co jest przekazywane: wyłącznie treści niezbędne dla danej funkcji — skanowane przez Ciebie zdjęcie, nagrywany przez Ciebie głos, wpisywany przez Ciebie tekst, odpowiednie nazwy produktów z Twoich zapasów oraz ustawione przez Ciebie preferencje żywieniowe lub alergie, jeżeli funkcja potrzebuje ich do udzielenia bezpiecznej odpowiedzi. Nie przekazujemy nazwy Twojego konta, Twojego adresu e-mail ani identyfikatorów konta. Wszystko, co wpiszesz w rozmowie, jest przekazywane w niezmienionej formie, więc jeżeli podasz Holo swoje imię, zostanie ono przetworzone jak każda inna wiadomość. Każdemu dostawcy umownie zabroniono wykorzystywania Twoich treści do trenowania jego modeli i jest on zobowiązany do zapewnienia ochrony równoważnej z niniejszą Polityką.
 

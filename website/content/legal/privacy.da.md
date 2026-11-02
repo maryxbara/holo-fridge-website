@@ -103,9 +103,9 @@ Vi benytter eksterne AI-udbydere. I så fald:
 Afhængigt af funktionen behandles dit input af følgende udbydere, der handler efter vores instrukser:
 
 - **OpenAI, L.L.C. (USA)** — analyse af tekst og billeder (GPT-modeller); taletranskribering; oplæste svar (tekst-til-tale); generering af opskriftsbilleder
-- **Google LLC (USA)** — tekstudtræk fra fotos, kvitteringer og etiketter, objektgenkendelse og stregkodelæsning (Cloud Vision)
+- **Google LLC (USA)** — læsning af tekst og genkendelse af genstande eller objekter på fotos (Cloud Vision)
 
-Kalorier og næringsstoffer produceres ikke af AI. De beregnes af vores servere ud fra fødevaredatabaser — **FatSecret** og **Open Food Facts** — som kun modtager fødevarenavne, aldrig dine kontodata. Sundhedsdata sendes aldrig til nogen AI-udbyder eller fødevaredatabase. Widgets på startskærmen læser et øjebliksbillede, der er gemt på din enhed, og foretager ingen netværks- eller AI-forespørgsler.
+Kalorier og næringsstoffer produceres ikke af AI. De beregnes af vores servere ud fra fødevaredatabaser — **FatSecret** (fødevarenavne eller stregkoder), **Open Food Facts** (kun stregkoder) og **USDA FoodData Central** (kun fødevarenavne, fra vores server) — aldrig dine kontodata. Sundhedsdata sendes aldrig til nogen AI-udbyder eller fødevaredatabase. Widgets på startskærmen læser et øjebliksbillede, der er gemt på din enhed, og foretager ingen netværks- eller AI-forespørgsler.
 
 Hvad der sendes: kun det indhold, funktionen kræver — det foto, du scanner, det taleinput, du optager, den tekst, du skriver, de relevante varenavne fra dit lager og de kostpræferencer eller allergier, du har angivet, når funktionen har brug for dem for at kunne give dig et sikkert svar. Vi sender ikke dit kontonavn, din e-mailadresse eller dine kontoidentifikatorer. Alt, hvad du skriver i en samtale, sendes, som du skrev det, så hvis du fortæller Holo dit navn, behandles det som enhver anden besked. Hver udbyder er kontraktligt afskåret fra at bruge dit indhold til at træne sine modeller og er forpligtet til beskyttelse svarende til denne Politik.
 

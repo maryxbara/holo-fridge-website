@@ -103,9 +103,9 @@ Käytämme ulkopuolisia tekoälytoimittajia. Tällöin:
 Ominaisuuden mukaan syötteesi käsittelevät seuraavat toimittajat, jotka toimivat ohjeidemme mukaisesti:
 
 - **OpenAI, L.L.C. (USA)** — tekstin ja kuvien analysointi (GPT-mallit); puheen litterointi; puhutut vastaukset (teksti puheeksi); reseptikuvien luominen
-- **Google LLC (USA)** — tekstin poiminta kuvista, kuiteista ja etiketeistä, kohteiden tunnistus ja viivakoodien lukeminen (Cloud Vision)
+- **Google LLC (USA)** — tekstin lukeminen ja esineiden tai kohteiden tunnistaminen kuvista (Cloud Vision)
 
-Tekoäly ei tuota kaloreita eikä ravintoaineita. Palvelimemme laskevat ne ruokatietokannoista — **FatSecret** ja **Open Food Facts** —, jotka saavat vain ruokien nimet, eivät koskaan tilitietojasi. Terveystietoja ei koskaan lähetetä millekään tekoälytoimittajalle tai ruokatietokannalle. Aloitusnäytön widgetit lukevat laitteellesi tallennetun tilannekuvan eivätkä tee verkko- tai tekoälypyyntöjä.
+Tekoäly ei tuota kaloreita eikä ravintoaineita. Palvelimemme laskevat ne ruokatietokannoista — **FatSecret** (ruokien nimet tai viivakoodit), **Open Food Facts** (vain viivakoodit) ja **USDA FoodData Central** (vain ruokien nimet, palvelimeltamme) — eivät koskaan tilitietojasi. Terveystietoja ei koskaan lähetetä millekään tekoälytoimittajalle tai ruokatietokannalle. Aloitusnäytön widgetit lukevat laitteellesi tallennetun tilannekuvan eivätkä tee verkko- tai tekoälypyyntöjä.
 
 Mitä lähetetään: vain ominaisuuden edellyttämä sisältö — skannaamasi kuva, tallentamasi puhesyöte, kirjoittamasi teksti, olennaiset tuotenimet varastostasi sekä asettamasi ruokavaliomieltymykset tai allergiat, kun ominaisuus tarvitsee niitä antaakseen sinulle turvallisen vastauksen. Emme lähetä tilisi nimeä, sähköpostiosoitettasi tai tilitunnisteitasi. Kaikki, mitä kirjoitat keskusteluun, lähetetään sellaisena kuin sen kirjoitit, joten jos kerrot Hololle nimesi, se käsitellään kuten mikä tahansa muu viesti. Jokaista toimittajaa on sopimuksin kielletty käyttämästä sisältöäsi malliensa kouluttamiseen, ja sen on huolehdittava tätä Käytäntöä vastaavasta suojasta.
 

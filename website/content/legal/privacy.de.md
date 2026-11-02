@@ -103,9 +103,9 @@ Für diese Funktionen setzen wir Dritt-KI-Anbieter ein. Dabei gilt:
 Je nach Funktion werden Ihre Eingaben von den folgenden Anbietern verarbeitet, die nach unseren Weisungen handeln:
 
 - **OpenAI, L.L.C. (USA)** — Text- und Bildanalyse (GPT-Modelle); Sprachtranskription; gesprochene Antworten (Text-zu-Sprache); Erzeugung von Rezeptbildern
-- **Google LLC (USA)** — Textextraktion aus Fotos, Kassenbons und Etiketten, Objekterkennung und Barcode-Erkennung (Cloud Vision)
+- **Google LLC (USA)** — Lesen von Text und Erkennen von Gegenständen oder Objekten auf Fotos (Cloud Vision)
 
-Kalorien und Nährstoffe werden nicht von KI erzeugt. Sie werden von unseren Servern aus Lebensmitteldatenbanken berechnet — **FatSecret** und **Open Food Facts** —, die nur Lebensmittelnamen erhalten, niemals Ihre Kontodaten. Gesundheitsdaten werden niemals an einen KI-Anbieter oder eine Lebensmitteldatenbank gesendet. Home-Screen-Widgets lesen einen auf Ihrem Gerät gespeicherten Schnappschuss und stellen keine Netzwerk- oder KI-Anfragen.
+Kalorien und Nährstoffe werden nicht von KI erzeugt. Sie werden von unseren Servern aus Lebensmitteldatenbanken berechnet — **FatSecret** (Lebensmittelnamen oder Barcodes), **Open Food Facts** (nur Barcodes) und **USDA FoodData Central** (nur Lebensmittelnamen, von unserem Server) — niemals Ihre Kontodaten. Gesundheitsdaten werden niemals an einen KI-Anbieter oder eine Lebensmitteldatenbank gesendet. Home-Screen-Widgets lesen einen auf Ihrem Gerät gespeicherten Schnappschuss und stellen keine Netzwerk- oder KI-Anfragen.
 
 Was übermittelt wird: nur die für die Funktion erforderlichen Inhalte — das Foto, das Sie scannen, die Spracheingabe, die Sie aufnehmen, der Text, den Sie eingeben, die relevanten Produktnamen aus Ihrem Bestand sowie von Ihnen hinterlegte Ernährungspräferenzen oder Allergien, soweit die Funktion sie benötigt, um Ihnen eine sichere Antwort zu geben. Wir übermitteln nicht Ihren Kontonamen, Ihre E-Mail-Adresse oder Ihre Kontokennungen. Alles, was Sie in eine Unterhaltung eingeben, wird so übermittelt, wie Sie es geschrieben haben; wenn Sie Holo also Ihren Namen nennen, wird dieser wie jede andere Nachricht verarbeitet. Jedem Anbieter ist es vertraglich untersagt, Ihre Inhalte zum Training seiner Modelle zu verwenden, und er ist zu einem Schutzniveau verpflichtet, das dieser Erklärung entspricht.
 

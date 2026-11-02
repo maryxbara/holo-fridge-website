@@ -101,9 +101,9 @@ We use third-party AI providers to power these features. When we do:
 Depending on the feature, your inputs are processed by the following providers, acting on our instructions:
 
 - **OpenAI, L.L.C. (USA)** — text and image analysis (GPT models); voice transcription; spoken replies (text-to-speech); recipe image generation
-- **Google LLC (USA)** — text extraction from photos, receipts and labels, object recognition, and barcode reading (Cloud Vision)
+- **Google LLC (USA)** — reading text and recognizing items or objects in photos (Cloud Vision)
 
-Calories and nutrients are not produced by AI. They are calculated by our servers from food databases — **FatSecret** and **Open Food Facts** — which receive only the names of foods, never your account data. Health data is never sent to any AI provider or food database. Home Screen widgets read a snapshot stored on your device and make no network or AI requests.
+Calories and nutrients are not produced by AI. They are calculated by our servers from food databases — **FatSecret** (food names or barcodes), **Open Food Facts** (barcodes only) and **USDA FoodData Central** (food names only, from our server) — never your account data. Health data is never sent to any AI provider or food database. Home Screen widgets read a snapshot stored on your device and make no network or AI requests.
 
 What is sent: only the content required for the feature — the photo you scan, the voice input you record, the text you type, the relevant item names from your inventory, and any dietary preferences or allergies you have set, where the feature needs them to give you a safe answer. We do not send your account name, your email address, or your account identifiers. Anything you type into a conversation is sent as you wrote it, so if you tell Holo your name it is processed like any other message. Each provider is contractually restricted from using your content to train its models and is bound to protections equal to this Policy.
 

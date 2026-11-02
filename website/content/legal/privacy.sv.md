@@ -103,9 +103,9 @@ Vi anlitar externa AI-leverantörer. I sådana fall:
 Beroende på funktionen behandlas dina indata av följande leverantörer, som agerar på våra instruktioner:
 
 - **OpenAI, L.L.C. (USA)** — analys av text och bilder (GPT-modeller); rösttranskribering; upplästa svar (text till tal); generering av receptbilder
-- **Google LLC (USA)** — textutläsning från foton, kvitton och etiketter, objektigenkänning och streckkodsläsning (Cloud Vision)
+- **Google LLC (USA)** — läsning av text och igenkänning av föremål eller objekt på foton (Cloud Vision)
 
-Kalorier och näringsämnen produceras inte av AI. De beräknas av våra servrar utifrån livsmedelsdatabaser — **FatSecret** och **Open Food Facts** — som bara tar emot livsmedelsnamn, aldrig dina kontouppgifter. Hälsodata skickas aldrig till någon AI-leverantör eller livsmedelsdatabas. Widgetar på hemskärmen läser en ögonblicksbild som lagras på din enhet och gör inga nätverks- eller AI-anrop.
+Kalorier och näringsämnen produceras inte av AI. De beräknas av våra servrar utifrån livsmedelsdatabaser — **FatSecret** (livsmedelsnamn eller streckkoder), **Open Food Facts** (enbart streckkoder) och **USDA FoodData Central** (enbart livsmedelsnamn, från vår server) — aldrig dina kontouppgifter. Hälsodata skickas aldrig till någon AI-leverantör eller livsmedelsdatabas. Widgetar på hemskärmen läser en ögonblicksbild som lagras på din enhet och gör inga nätverks- eller AI-anrop.
 
 Vad som skickas: endast det innehåll som funktionen kräver — fotot du skannar, röstinmatningen du spelar in, texten du skriver, de relevanta produktnamnen från ditt lager och de kostpreferenser eller allergier du har angett, när funktionen behöver dem för att ge dig ett säkert svar. Vi skickar inte ditt kontonamn, din e-postadress eller dina kontoidentifierare. Allt du skriver i en konversation skickas så som du skrev det, så om du berättar ditt namn för Holo behandlas det som vilket annat meddelande som helst. Varje leverantör är enligt avtal förbjuden att använda ditt innehåll för att träna sina modeller och är bunden av skydd som motsvarar denna Policy.
 

@@ -103,9 +103,9 @@ Kai kurios funkcijos naudoja DI naudotojo pateiktai informacijai analizuoti ir r
 Atsižvelgiant į funkciją, jūsų įvestį pagal mūsų nurodymus apdoroja šie teikėjai:
 
 - **OpenAI, L.L.C. (JAV)** — teksto ir vaizdų analizė (GPT modeliai); balso transkripcija; balsu skaitomi atsakymai (tekstas į kalbą); receptų vaizdų generavimas
-- **Google LLC (JAV)** — teksto ištraukimas iš nuotraukų, kvitų ir etikečių, objektų atpažinimas ir brūkšninių kodų nuskaitymas (Cloud Vision)
+- **Google LLC (JAV)** — teksto skaitymas ir daiktų ar objektų atpažinimas nuotraukose (Cloud Vision)
 
-Kalorijų ir maistinių medžiagų DI negeneruoja. Jas apskaičiuoja mūsų serveriai pagal maisto duomenų bazes — **FatSecret** ir **Open Food Facts**, — kurios gauna tik maisto produktų pavadinimus, niekada jūsų paskyros duomenų. Sveikatos duomenys niekada nesiunčiami jokiam DI teikėjui ar maisto duomenų bazei. Pradžios ekrano valdikliai skaito jūsų įrenginyje saugomą momentinę kopiją ir nesiunčia jokių tinklo ar DI užklausų.
+Kalorijų ir maistinių medžiagų DI negeneruoja. Jas apskaičiuoja mūsų serveriai pagal maisto duomenų bazes — **FatSecret** (maisto produktų pavadinimai arba brūkšniniai kodai), **Open Food Facts** (tik brūkšniniai kodai) ir **USDA FoodData Central** (tik maisto produktų pavadinimai, iš mūsų serverio) — niekada jūsų paskyros duomenų. Sveikatos duomenys niekada nesiunčiami jokiam DI teikėjui ar maisto duomenų bazei. Pradžios ekrano valdikliai skaito jūsų įrenginyje saugomą momentinę kopiją ir nesiunčia jokių tinklo ar DI užklausų.
 
 Kas perduodama: tik funkcijai reikalingas turinys — jūsų nuskaitoma nuotrauka, jūsų įrašomas balso įrašas, jūsų įvedamas tekstas, atitinkami produktų pavadinimai iš jūsų atsargų ir jūsų nurodytos mitybos preferencijos ar alergijos, kai funkcijai jų reikia saugiam atsakymui pateikti. Neperduodame jūsų paskyros vardo, el. pašto adreso ar paskyros identifikatorių. Viskas, ką parašote pokalbyje, perduodama taip, kaip parašėte, todėl jei nurodote Holo savo vardą, jis apdorojamas kaip bet kuris kitas pranešimas. Kiekvienam teikėjui sutartimis draudžiama naudoti jūsų turinį savo modeliams mokyti ir jis privalo užtikrinti šiai Politikai lygiavertę apsaugą.
 

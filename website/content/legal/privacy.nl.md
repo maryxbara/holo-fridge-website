@@ -103,9 +103,9 @@ Wij maken gebruik van externe AI-aanbieders. In dat geval:
 Afhankelijk van de functie wordt uw invoer verwerkt door de volgende aanbieders, die handelen volgens onze instructies:
 
 - **OpenAI, L.L.C. (VS)** — tekst- en beeldanalyse (GPT-modellen); spraaktranscriptie; gesproken antwoorden (tekst-naar-spraak); genereren van receptafbeeldingen
-- **Google LLC (VS)** — tekstextractie uit foto's, kassabonnen en etiketten, objectherkenning en het lezen van streepjescodes (Cloud Vision)
+- **Google LLC (VS)** — tekst lezen en artikelen of objecten herkennen op foto's (Cloud Vision)
 
-Calorieën en voedingsstoffen worden niet door AI geproduceerd. Ze worden door onze servers berekend op basis van voedingsdatabases — **FatSecret** en **Open Food Facts** — die alleen de namen van voedingsmiddelen ontvangen, nooit uw accountgegevens. Gezondheidsgegevens worden nooit naar een AI-aanbieder of voedingsdatabase gestuurd. Widgets op het beginscherm lezen een momentopname die op uw apparaat is opgeslagen en doen geen netwerk- of AI-verzoeken.
+Calorieën en voedingsstoffen worden niet door AI geproduceerd. Ze worden door onze servers berekend op basis van voedingsdatabases — **FatSecret** (namen van voedingsmiddelen of barcodes), **Open Food Facts** (alleen barcodes) en **USDA FoodData Central** (alleen namen van voedingsmiddelen, vanaf onze server) — nooit uw accountgegevens. Gezondheidsgegevens worden nooit naar een AI-aanbieder of voedingsdatabase gestuurd. Widgets op het beginscherm lezen een momentopname die op uw apparaat is opgeslagen en doen geen netwerk- of AI-verzoeken.
 
 Wat er wordt verzonden: uitsluitend de content die de functie nodig heeft — de foto die u scant, de spraakinvoer die u opneemt, de tekst die u typt, de relevante productnamen uit uw voorraad en de voedingsvoorkeuren of allergieën die u hebt ingesteld, voor zover de functie deze nodig heeft om u een veilig antwoord te geven. Wij verzenden niet uw accountnaam, uw e-mailadres of uw account-ID's. Alles wat u in een gesprek typt, wordt verzonden zoals u het hebt geschreven; als u Holo dus uw naam vertelt, wordt die als elk ander bericht verwerkt. Het is elke aanbieder contractueel verboden uw content te gebruiken om zijn modellen te trainen en hij is gehouden aan waarborgen die gelijkwaardig zijn aan dit Beleid.
 
