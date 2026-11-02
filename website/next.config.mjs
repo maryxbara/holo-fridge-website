@@ -6,6 +6,9 @@ const nextConfig = {
     // build, so browsers that prefer AVIF get a blank phone mockup.
     formats: ["image/webp"],
   },
+  async redirects() {
+    return [{ source: '/auth/:path*', destination: 'https://api.holofridge.com/auth/:path*', permanent: false }];
+  },
 };
 
 export default nextConfig;
