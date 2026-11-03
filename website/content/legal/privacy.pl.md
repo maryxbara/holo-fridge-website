@@ -24,7 +24,7 @@ Spółka z ograniczoną odpowiedzialnością (uždaroji akcinė bendrovė) zarej
 Kod spółki: 305706222
 Adres rejestrowy: Liepų g. 8, Ketvergių k., Klaipėdos r., Litwa
 
-E-mail (prywatność): privacy@holofridge.com
+E-mail (prywatność): support@holofridge.com
 E-mail (pomoc): support@holofridge.com
 
 „Holo Fridge", „HoloFridge" i „Holo" oznaczają produkt prowadzony przez BML BIG, UAB („my", „nas", „Spółka").
@@ -203,7 +203,7 @@ Tam, gdzie ma to zastosowanie, przysługują Ci prawa do:
 **Jak skorzystać z praw:**
 
 - W aplikacji (usunięcie danych, eksport oraz wycofanie zgody na AI lub zgody zdrowotnej): Profil → Prywatność i dane
-- E-mail (dostęp, sprostowanie, przenoszenie danych i wszelkie inne żądania): privacy@holofridge.com
+- E-mail (dostęp, sprostowanie, przenoszenie danych i wszelkie inne żądania): support@holofridge.com
 
 Możesz w każdej chwili samodzielnie usunąć swoje konto i wszystkie powiązane z nim dane — zobacz https://holofridge.com/delete-account.
 
@@ -225,4 +225,4 @@ W sprawach prywatności, żądań lub skarg:
 
 **BML BIG, UAB**
 Liepų g. 8, Ketvergių k., Klaipėdos r., Litwa
-E-mail: privacy@holofridge.com
+E-mail: support@holofridge.com

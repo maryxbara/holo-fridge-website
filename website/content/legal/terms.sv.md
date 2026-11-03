@@ -153,5 +153,5 @@ Dessa Villkor har upprättats på engelska. Översättningar tillhandahålls end
 Liepų g. 8, Ketvergių k., Klaipėdos r., Litauen
 
 Support: support@holofridge.com
-Juridik: privacy@holofridge.com
-Integritet: privacy@holofridge.com
+Juridik: support@holofridge.com
+Integritet: support@holofridge.com

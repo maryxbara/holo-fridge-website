@@ -153,5 +153,5 @@ Les présentes Conditions sont rédigées en anglais. Les traductions sont fourn
 Liepų g. 8, Ketvergių k., Klaipėdos r., Lituanie
 
 Assistance : support@holofridge.com
-Questions juridiques : privacy@holofridge.com
-Confidentialité : privacy@holofridge.com
+Questions juridiques : support@holofridge.com
+Confidentialité : support@holofridge.com

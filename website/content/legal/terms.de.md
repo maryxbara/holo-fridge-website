@@ -153,5 +153,5 @@ Diese Bedingungen wurden in englischer Sprache verfasst. Übersetzungen dienen n
 Liepų g. 8, Ketvergių k., Klaipėdos r., Litauen
 
 Support: support@holofridge.com
-Rechtliches: privacy@holofridge.com
-Datenschutz: privacy@holofridge.com
+Rechtliches: support@holofridge.com
+Datenschutz: support@holofridge.com

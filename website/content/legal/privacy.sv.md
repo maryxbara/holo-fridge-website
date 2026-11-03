@@ -24,7 +24,7 @@ Ett privat aktiebolag (uždaroji akcinė bendrovė) registrerat i Republiken Lit
 Organisationskod: 305706222
 Registrerad adress: Liepų g. 8, Ketvergių k., Klaipėdos r., Litauen
 
-E-post (integritet): privacy@holofridge.com
+E-post (integritet): support@holofridge.com
 E-post (support): support@holofridge.com
 
 „Holo Fridge", „HoloFridge" och „Holo" avser produkten som drivs av BML BIG, UAB („vi", „oss", „Bolaget").
@@ -203,7 +203,7 @@ Där det är tillämpligt har du rätt till:
 **Så utövar du dina rättigheter:**
 
 - I appen (radering, export och återkallande av AI- eller hälsosamtycke): Profil → Integritet och data
-- E-post (tillgång, rättelse, dataportabilitet och alla andra begäranden): privacy@holofridge.com
+- E-post (tillgång, rättelse, dataportabilitet och alla andra begäranden): support@holofridge.com
 
 Du kan själv radera ditt konto och alla tillhörande uppgifter när som helst — se https://holofridge.com/delete-account.
 
@@ -225,4 +225,4 @@ För integritetsfrågor, förfrågningar eller klagomål:
 
 **BML BIG, UAB**
 Liepų g. 8, Ketvergių k., Klaipėdos r., Litauen
-E-post: privacy@holofridge.com
+E-post: support@holofridge.com

@@ -24,7 +24,7 @@
 Код компанії: 305706222
 Юридична адреса: Liepų g. 8, Ketvergių k., Klaipėdos r., Литва
 
-Email (конфіденційність): privacy@holofridge.com
+Email (конфіденційність): support@holofridge.com
 Email (підтримка): support@holofridge.com
 
 «Holo Fridge», «HoloFridge» та «Holo» означають продукт, яким керує BML BIG, UAB («ми», «нас», «Компанія»).
@@ -203,7 +203,7 @@ Email (підтримка): support@holofridge.com
 **Як скористатися правами:**
 
 - У застосунку (видалення, експорт і відкликання згоди на AI або на дані про здоров'я): Профіль → Приватність і дані
-- Email (доступ, виправлення, перенесення та будь-які інші запити): privacy@holofridge.com
+- Email (доступ, виправлення, перенесення та будь-які інші запити): support@holofridge.com
 
 Ви можете будь-коли самостійно видалити свій обліковий запис і всі пов'язані дані — див. https://holofridge.com/delete-account.
 
@@ -225,4 +225,4 @@ Email (підтримка): support@holofridge.com
 
 **BML BIG, UAB**
 Liepų g. 8, Ketvergių k., Klaipėdos r., Литва
-Email: privacy@holofridge.com
+Email: support@holofridge.com

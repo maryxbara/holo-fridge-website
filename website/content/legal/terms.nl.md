@@ -153,5 +153,5 @@ Deze Voorwaarden zijn opgesteld in het Engels. Vertalingen worden uitsluitend vo
 Liepų g. 8, Ketvergių k., Klaipėdos r., Litouwen
 
 Support: support@holofridge.com
-Juridisch: privacy@holofridge.com
-Privacy: privacy@holofridge.com
+Juridisch: support@holofridge.com
+Privacy: support@holofridge.com

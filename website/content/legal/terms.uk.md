@@ -153,5 +153,5 @@ Holo Fridge допомагає впорядковувати інформацію
 Liepų g. 8, Ketvergių k., Klaipėdos r., Литва
 
 Підтримка: support@holofridge.com
-Юридичні питання: privacy@holofridge.com
-Конфіденційність: privacy@holofridge.com
+Юридичні питання: support@holofridge.com
+Конфіденційність: support@holofridge.com

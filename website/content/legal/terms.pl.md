@@ -153,5 +153,5 @@ Niniejszy Regulamin został sporządzony w języku angielskim. Tłumaczenia udos
 Liepų g. 8, Ketvergių k., Klaipėdos r., Litwa
 
 Pomoc: support@holofridge.com
-Sprawy prawne: privacy@holofridge.com
-Prywatność: privacy@holofridge.com
+Sprawy prawne: support@holofridge.com
+Prywatność: support@holofridge.com

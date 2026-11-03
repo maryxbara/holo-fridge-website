@@ -153,5 +153,5 @@ Holo Fridge помогает упорядочивать информацию о 
 Liepų g. 8, Ketvergių k., Klaipėdos r., Литва
 
 Поддержка: support@holofridge.com
-Юридические вопросы: privacy@holofridge.com
-Конфиденциальность: privacy@holofridge.com
+Юридические вопросы: support@holofridge.com
+Конфиденциальность: support@holofridge.com

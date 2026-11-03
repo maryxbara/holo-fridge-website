@@ -153,5 +153,5 @@ Galime keisti Paslaugą ir šias Sąlygas. Jei pakeitimai esminiai, pranešime, 
 Liepų g. 8, Ketvergių k., Klaipėdos r., Lietuva
 
 Pagalba: support@holofridge.com
-Teisiniai klausimai: privacy@holofridge.com
-Privatumas: privacy@holofridge.com
+Teisiniai klausimai: support@holofridge.com
+Privatumas: support@holofridge.com

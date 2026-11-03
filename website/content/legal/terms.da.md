@@ -153,5 +153,5 @@ Disse Vilkår er udarbejdet på engelsk. Oversættelser stilles kun til rådighe
 Liepų g. 8, Ketvergių k., Klaipėdos r., Litauen
 
 Support: support@holofridge.com
-Juridisk: privacy@holofridge.com
-Privatliv: privacy@holofridge.com
+Juridisk: support@holofridge.com
+Privatliv: support@holofridge.com

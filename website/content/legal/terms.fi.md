@@ -153,5 +153,5 @@ Nämä Ehdot on laadittu englanniksi. Käännökset tarjotaan vain käyttömukav
 Liepų g. 8, Ketvergių k., Klaipėdos r., Liettua
 
 Tuki: support@holofridge.com
-Oikeudelliset asiat: privacy@holofridge.com
-Tietosuoja: privacy@holofridge.com
+Oikeudelliset asiat: support@holofridge.com
+Tietosuoja: support@holofridge.com

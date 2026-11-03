@@ -153,5 +153,5 @@ Questi Termini sono redatti in inglese. Le traduzioni sono fornite solo per como
 Liepų g. 8, Ketvergių k., Klaipėdos r., Lituania
 
 Assistenza: support@holofridge.com
-Questioni legali: privacy@holofridge.com
-Privacy: privacy@holofridge.com
+Questioni legali: support@holofridge.com
+Privacy: support@holofridge.com
