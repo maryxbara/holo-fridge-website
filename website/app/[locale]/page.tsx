@@ -7,6 +7,7 @@ import AdventBand from "@/components/v4/AdventBand";
 import AppStrip from "@/components/v4/AppStrip";
 import FinalV4 from "@/components/v4/FinalV4";
 import HeroV4 from "@/components/v4/HeroV4";
+import { LuxCards } from "@/components/v4/LuxCards";
 import PlansV4 from "@/components/v4/PlansV4";
 import Snow from "@/components/v4/Snow";
 import { isValidLocale, type Locale } from "@/lib/i18n";
@@ -37,6 +38,7 @@ export default async function Home({
     <>
       <Navbar locale={locale} />
       <Snow />
+      <LuxCards arrive={false} selector=".v4-card, .v4-plan, .glass.group, .v4-adv" />
       <main className="relative">
         <HeroV4 locale={locale} />
         <AppStrip locale={locale} />

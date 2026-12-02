@@ -203,3 +203,54 @@
 @media (min-width: 641px) and (max-width: 900px) {
   .v4-doors { max-width: 460px; }
 }
+
+/* Lux card motion (2 Dec 2026), see LuxCards. The entrance is a keyframe animation on
+   opacity/translate/scale/filter, so each card's own transitions and hover lift stay untouched. */
+@keyframes lux-arrive {
+  from { opacity: 0; translate: 0 26px; scale: .985; filter: blur(8px); }
+  to   { opacity: 1; translate: 0 0; scale: 1; filter: blur(0); }
+}
+.lux:not(.lux-in) { opacity: 0; }
+.lux.lux-in:not(.lux-still) { animation: lux-arrive 1.05s cubic-bezier(.2,.7,.1,1) both; animation-delay: calc(var(--lux-i, 0) * 90ms); }
+.lux { isolation: isolate; }
+.lux-light { position: absolute; inset: 0; z-index: -1; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .5s ease;
+  background: radial-gradient(260px circle at var(--lux-x, 50%) var(--lux-y, 50%), rgba(111, 227, 214, .16), transparent 70%); }
+.lux:hover > .lux-light { opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .lux:not(.lux-in), .lux.lux-in:not(.lux-still) { opacity: 1; animation: none; }
+  .lux-light { display: none; }
+}
+
+/* App strip, scroll-linked (2 Dec 2026): a soft fan that settles into one line, then a quiet parallax.
+   --e arrival 0→1, --t passage −1→1 (StripMotion); --k position from centre, --d its distance, --alt ±1. */
+.v4-strip-motion { --e: 0; --t: 0; perspective: 1600px; }
+.v4-strip-motion .v4-strip-m {
+  transform:
+    translateY(calc((var(--d) * 46px + 70px) * (1 - var(--e)) + var(--alt) * var(--t) * 18px))
+    rotateY(calc(var(--k) * -16deg * (1 - var(--e))))
+    rotateX(calc(14deg * (1 - var(--e))))
+    scale(calc(0.9 + 0.1 * var(--e)));
+  opacity: calc(0.15 + 0.85 * var(--e));
+  filter: blur(calc((1 - var(--e)) * 6px));
+  transform-origin: 50% 100%;
+  will-change: transform, opacity, filter;
+}
+.v4-strip-motion .v4-strip-i b, .v4-strip-motion .v4-strip-i small {
+  display: block; opacity: calc(var(--e) * 1.4 - 0.4); translate: 0 calc((1 - var(--e)) * 14px);
+}
+@media (max-width: 1180px) {
+  /* the strip scrolls sideways here: rise together, no fan, no parallax */
+  .v4-strip-motion .v4-strip-m { transform: translateY(calc(50px * (1 - var(--e)))) scale(calc(0.94 + 0.06 * var(--e))); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .v4-strip-motion .v4-strip-m { transform: none; opacity: 1; filter: none; }
+  .v4-strip-motion .v4-strip-i b, .v4-strip-motion .v4-strip-i small { opacity: 1; translate: none; }
+}
+
+/* Nav veil (2 Dec 2026): frosted fade behind the floating nav once the page scrolls. */
+.nav-veil { position: absolute; inset: 0 0 auto 0; height: 104px; pointer-events: none; opacity: 0; transition: opacity .5s ease;
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  background: linear-gradient(to bottom, rgba(244, 250, 249, .78), rgba(244, 250, 249, 0));
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent); mask-image: linear-gradient(to bottom, #000 55%, transparent); }
+.dark .nav-veil { background: linear-gradient(to bottom, rgba(4, 8, 8, .8), rgba(4, 8, 8, 0)); }
+.nav-veil.on { opacity: 1; }

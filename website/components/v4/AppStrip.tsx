@@ -1,5 +1,7 @@
 import IPhone from "./IPhone";
 import Reveal from "../Reveal";
+import StripMotion from "./StripMotion";
+import type { CSSProperties } from "react";
 import { type Locale } from "@/lib/i18n";
 import { homeV4 } from "@/lib/home-v4";
 
@@ -17,15 +19,21 @@ export default function AppStrip({ locale }: { locale: Locale }) {
         </Reveal>
         <Reveal delay={0.14} y={18}><p className="v4-lead mt-4">{c.appLead}</p></Reveal>
       </div>
-      <div className="v4-strip mx-auto mt-16 max-w-[1200px]">
-        {SCREENS.map((s, i) => (
-          <Reveal key={s} delay={0.06 * i} className="v4-strip-i">
-            <IPhone src={`/v4/screens/${s}.webp`} alt={c.shots[i]![0]} sizes="210px" />
-            <b>{c.shots[i]![0]}</b>
-            <small>{c.shots[i]![1]}</small>
-          </Reveal>
-        ))}
-      </div>
+      <StripMotion>
+        {SCREENS.map((s, i) => {
+          const k = i - (SCREENS.length - 1) / 2;
+          const style = { "--k": k, "--d": Math.abs(k), "--alt": i % 2 ? 1 : -1 } as CSSProperties;
+          return (
+            <div key={s} className="v4-strip-i" style={style}>
+              <div className="v4-strip-m">
+                <IPhone src={`/v4/screens/${s}.webp`} alt={c.shots[i]![0]} sizes="210px" />
+              </div>
+              <b>{c.shots[i]![0]}</b>
+              <small>{c.shots[i]![1]}</small>
+            </div>
+          );
+        })}
+      </StripMotion>
     </section>
   );
 }
