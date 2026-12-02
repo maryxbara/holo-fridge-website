@@ -22,7 +22,7 @@ export default function AdventBand({ locale }: { locale: Locale }) {
           <div className="lg:mr-[130px]">
             <AdventDoors />
           </div>
-          <Image className="v4-adv-holo" src="/v4/holo-winter.webp" alt="" width={720} height={957} sizes="140px" />
+          <Image className="v4-adv-holo" src="/v4/holo-winter.webp" alt="" width={720} height={952} sizes="140px" />
         </div>
       </Reveal>
     </section>

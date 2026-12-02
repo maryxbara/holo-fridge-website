@@ -35,10 +35,13 @@ export default function HeroV4({ locale }: { locale: Locale }) {
 
         <div className="relative lg:col-span-6">
           <div className="v4-stage">
+            <span className="v4-aura" aria-hidden />
+            <span className="v4-orbit" aria-hidden />
+            <span className="v4-orbit o2" aria-hidden />
             <div className="v4-phone-wrap">
               <IPhone src="/v4/screens/home.webp" alt={c.phoneAlt} priority sizes="(max-width: 640px) 52vw, 310px" />
             </div>
-            <Image className="v4-holo" src="/v4/holo-winter.webp" alt="" width={720} height={957} priority sizes="(max-width: 640px) 40vw, 260px" />
+            <Image className="v4-holo" src="/v4/holo-winter.webp" alt="" width={720} height={952} priority sizes="(max-width: 640px) 40vw, 260px" />
             <GlassFloat className="v4-gc-a" icon="drop" kicker={c.c1k} title={c.c1t} sub={c.c1s} />
             <GlassFloat className="v4-gc-b" icon="euro" kicker={c.c2k} title={c.c2v} sub={c.c2s} big />
           </div>
