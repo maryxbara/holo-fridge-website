@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
-import FeaturesSection from "@/components/FeaturesSection";
 import Footer from "@/components/Footer";
 import MeetHoloSection from "@/components/MeetHoloSection";
 import Navbar from "@/components/Navbar";
 import AdventBand from "@/components/v4/AdventBand";
 import AppStrip from "@/components/v4/AppStrip";
-import CoachBand from "@/components/v4/CoachBand";
 import DayBand from "@/components/v4/DayBand";
 import ScanBand from "@/components/v4/ScanBand";
 import SystemPillars from "@/components/v4/SystemPillars";
@@ -30,7 +28,7 @@ export async function generateMetadata({
 }
 
 // v4 (winter 2026), top to bottom: Hero → The app (#how-it-works) → Advent →
-// What Holo does → With your coach (#coach) → Meet Holo → Plans → Final CTA (#download) → Footer (unchanged).
+// Meet Holo (19 Dec 2026: 'Three everyday tasks' and the coach band removed — Two sides carries the coach, #two-sides) → Plans → Final CTA (#download) → Footer (unchanged).
 export default async function Home({
   params,
 }: {
@@ -50,8 +48,6 @@ export default async function Home({
         <ScanBand locale={locale} />
         <AppStrip locale={locale} />
         <AdventBand locale={locale} />
-        <FeaturesSection locale={locale} />
-        <CoachBand locale={locale} />
         <MeetHoloSection locale={locale} />
         <TwoSides locale={locale} />
         <DayBand locale={locale} />

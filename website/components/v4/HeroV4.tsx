@@ -35,7 +35,7 @@ export default function HeroV4({ locale }: { locale: Locale }) {
             {c.noteFree} · <b>Standard {c.p1}</b> · <b>Premium {c.p2}</b> {c.noteMonth}
           </p>
           <p className="v4-note hero-in mt-2" style={{ animationDelay: "420ms" }}>
-            <a href={`/${locale}#coach`} style={{ color: "inherit", textDecoration: "none", borderBottom: "1px solid var(--v4-tq)" }}>{c.noteCoach}</a>
+            <a href={`/${locale}#two-sides`} style={{ color: "inherit", textDecoration: "none", borderBottom: "1px solid var(--v4-tq)" }}>{c.noteCoach}</a>
           </p>
         </div>
 

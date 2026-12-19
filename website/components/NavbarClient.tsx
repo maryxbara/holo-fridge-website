@@ -61,7 +61,7 @@ export default function NavbarClient({ locale, labels }: NavbarClientProps) {
     { href: `/${locale}#how-it-works`, label: labels.howItWorks },
     { href: `/${locale}#meet-holo`, label: labels.meetHolo },
     { href: `/${locale}#advent`, label: labels.advent },
-    { href: `/${locale}#coach`, label: labels.coach },
+    { href: `/${locale}#two-sides`, label: labels.coach },
     { href: `/${locale}#plans`, label: labels.plans },
     { href: `/${locale}/support`, label: labels.support },
   ];
