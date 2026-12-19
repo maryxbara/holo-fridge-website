@@ -3,7 +3,7 @@ import { ImageResponse } from "next/og";
 // Lives at the app root so there is one URL for every language. The
 // middleware explicitly skips /opengraph-image so it is not locale-redirected.
 export const runtime = "edge";
-export const alt = "Holo — Not just a fridge app";
+export const alt = "Holo Fridge — Not just an app. A calm kitchen system.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

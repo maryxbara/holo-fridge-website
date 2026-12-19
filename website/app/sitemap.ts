@@ -14,6 +14,9 @@ const ROUTES: { path: string; priority: number; changeFrequency: MetadataRoute.S
   { path: "",         priority: 1.0, changeFrequency: "weekly"  },
   { path: "/support", priority: 0.7, changeFrequency: "monthly" },
   { path: "/guides",  priority: 0.6, changeFrequency: "monthly" },
+  { path: "/best-fridge-app",      priority: 0.7, changeFrequency: "monthly" },
+  { path: "/food-expiry-tracker",  priority: 0.7, changeFrequency: "monthly" },
+  { path: "/holo-vs-samsung-food", priority: 0.7, changeFrequency: "monthly" },
   { path: "/privacy", priority: 0.3, changeFrequency: "yearly"  },
   { path: "/terms",   priority: 0.3, changeFrequency: "yearly"  },
 ];

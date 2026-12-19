@@ -17,8 +17,8 @@ export const translations = {
     // ------------------------------------------------------------------
 
     // Meta
-    siteTitle: 'Holo — Not just a fridge app',
-    siteDescription: 'Holo knows what\'s in your fridge, what\'s running out, and what\'s for dinner. Free to start on iOS.',
+    siteTitle: 'Holo Fridge — Not just an app. A calm kitchen system.',
+    siteDescription: 'One calm system for your fridge, meals and shopping — and your coach\'s plan. Free to start on iOS and Android.',
     // Navbar
     navHowItWorks: 'How it works',
     navMeetHolo: 'Meet Holo',
@@ -147,8 +147,8 @@ export const translations = {
   
   uk: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Не просто застосунок для холодильника',
-    siteDescription: 'Holo знає, що є у вашому холодильнику, які продукти закінчуються і що приготувати на вечерю. Почніть безкоштовно на iOS.',
+    siteTitle: 'Holo Fridge — Не просто застосунок. Спокійна система для кухні.',
+    siteDescription: 'Одна спокійна система для холодильника, меню й покупок — і для плану вашого тренера. Почніть безкоштовно на iOS та Android.',
     navGetHolo: 'Завантажити Holo',
     heroTitle: 'На одну щоденну турботу менше.',
     heroSubtitle: 'Holo знає, що є у вашому холодильнику, які продукти закінчуються і що приготувати на вечерю. Не просто застосунок для холодильника.',
@@ -270,8 +270,8 @@ export const translations = {
   
   ro: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Nu doar o aplicație pentru frigider',
-    siteDescription: 'Holo știe ce ai în frigider, ce e pe terminate și ce să gătești la cină. Începe gratuit pe iOS.',
+    siteTitle: 'Holo Fridge — Nu doar o aplicație. Un sistem calm pentru bucătărie.',
+    siteDescription: 'Un singur sistem calm pentru frigider, mese și cumpărături — și pentru planul antrenorului tău. Începe gratuit pe iOS și Android.',
     navGetHolo: 'Descarcă Holo',
     heroTitle: 'O grijă în minus în fiecare săptămână.',
     heroSubtitle: 'Holo știe ce ai în frigider, ce e pe terminate și ce să gătești la cină. Nu doar o aplicație pentru frigider.',
@@ -393,8 +393,8 @@ export const translations = {
   
   pl: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Nie tylko aplikacja do lodówki',
-    siteDescription: 'Holo wie, co masz w lodówce, co się kończy i co ugotować na obiad. Zacznij bezpłatnie na iOS.',
+    siteTitle: 'Holo Fridge — Nie tylko aplikacja. Spokojny system dla kuchni.',
+    siteDescription: 'Jeden spokojny system dla lodówki, posiłków i zakupów — i dla planu Twojego trenera. Zacznij bezpłatnie na iOS i Androidzie.',
     navGetHolo: 'Pobierz Holo',
     heroTitle: 'O jedną codzienną sprawę mniej na głowie.',
     heroSubtitle: 'Holo wie, co masz w lodówce, co się kończy i co ugotować na obiad. Nie tylko aplikacja do lodówki.',
@@ -516,8 +516,8 @@ export const translations = {
   
   de: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Nicht nur eine Kühlschrank-App',
-    siteDescription: 'Holo weiß, was du im Kühlschrank hast, was bald aufgebraucht ist und was es zum Abendessen gibt. Jetzt kostenlos auf iOS starten.',
+    siteTitle: 'Holo Fridge — Nicht nur eine App. Ein ruhiges System für deine Küche.',
+    siteDescription: 'Ein ruhiges System für Kühlschrank, Mahlzeiten und Einkauf — und für den Plan deines Coaches. Kostenlos starten auf iOS und Android.',
     navGetHolo: 'Holo herunterladen',
     heroTitle: 'Eine Alltagssorge weniger.',
     heroSubtitle: 'Holo weiß, was du im Kühlschrank hast, was bald aufgebraucht ist und was es zum Abendessen gibt. Nicht nur eine Kühlschrank-App.',
@@ -639,8 +639,8 @@ export const translations = {
   
   es: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — No es solo una app para la nevera',
-    siteDescription: 'Holo sabe qué tienes en la nevera, qué se está acabando y qué preparar para cenar. Empieza gratis en iOS.',
+    siteTitle: 'Holo Fridge — No es solo una app. Un sistema tranquilo para tu cocina.',
+    siteDescription: 'Un sistema tranquilo para tu nevera, tus comidas y tu compra — y para el plan de tu entrenador. Empieza gratis en iOS y Android.',
     navGetHolo: 'Descargar Holo',
     heroTitle: 'Una preocupación menos cada semana.',
     heroSubtitle: 'Holo sabe qué tienes en la nevera, qué se está acabando y qué preparar para cenar. No es solo una app para la nevera.',
@@ -762,8 +762,8 @@ export const translations = {
   
   it: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Non solo un\'app per il frigo',
-    siteDescription: 'Holo sa cosa hai in frigo, cosa sta per finire e cosa preparare per cena. Inizia gratis su iOS.',
+    siteTitle: 'Holo Fridge — Non solo un\'app. Un sistema calmo per la tua cucina.',
+    siteDescription: 'Un unico sistema calmo per frigo, pasti e spesa — e per il piano del tuo coach. Inizia gratis su iOS e Android.',
     navGetHolo: 'Scarica Holo',
     heroTitle: 'Un pensiero in meno ogni settimana.',
     heroSubtitle: 'Holo sa cosa hai in frigo, cosa sta per finire e cosa preparare per cena. Non solo un\'app per il frigo.',
@@ -885,8 +885,8 @@ export const translations = {
   
   fr: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Bien plus qu\'une appli pour le frigo',
-    siteDescription: 'Holo sait ce qu\'il y a dans votre frigo, ce qui commence à manquer et quoi préparer ce soir. Commencez gratuitement sur iOS.',
+    siteTitle: 'Holo Fridge — Bien plus qu\'une appli. Un système calme pour votre cuisine.',
+    siteDescription: 'Un système calme pour votre frigo, vos repas et vos courses — et pour le plan de votre coach. Gratuit pour commencer sur iOS et Android.',
     navGetHolo: 'Télécharger Holo',
     heroTitle: 'Un souci de moins au quotidien.',
     heroSubtitle: 'Holo sait ce qu\'il y a dans votre frigo, ce qui commence à manquer et quoi préparer ce soir. Bien plus qu\'une appli pour le frigo.',
@@ -1008,8 +1008,8 @@ export const translations = {
   
   ru: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Не просто приложение для холодильника',
-    siteDescription: 'Holo знает, что есть в вашем холодильнике, какие продукты заканчиваются и что приготовить на ужин. Начните бесплатно на iOS.',
+    siteTitle: 'Holo Fridge — Не просто приложение. Спокойная система для кухни.',
+    siteDescription: 'Одна спокойная система для холодильника, меню и покупок — и для плана вашего тренера. Начните бесплатно на iOS и Android.',
     navGetHolo: 'Скачать Holo',
     heroTitle: 'На одну повседневную заботу меньше.',
     heroSubtitle: 'Holo знает, что есть в вашем холодильнике, какие продукты заканчиваются и что приготовить на ужин. Не просто приложение для холодильника.',
@@ -1131,8 +1131,8 @@ export const translations = {
   
   lt: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Ne tik šaldytuvo programėlė',
-    siteDescription: 'Holo žino, ką turite šaldytuve, kokie produktai baigiasi ir ką gaminti vakarienei. Pradėkite nemokamai savo iOS įrenginyje.',
+    siteTitle: 'Holo Fridge — Ne tik programėlė. Rami virtuvės sistema.',
+    siteDescription: 'Viena rami sistema šaldytuvui, patiekalams ir pirkiniams — ir jūsų trenerio planui. Pradėkite nemokamai iOS ir Android.',
     navGetHolo: 'Atsisiųsti Holo',
     heroTitle: 'Vienu kasdieniu rūpesčiu mažiau.',
     heroSubtitle: 'Holo žino, ką turite šaldytuve, kokie produktai baigiasi ir ką gaminti vakarienei. Ne tik šaldytuvo programėlė.',
@@ -1254,8 +1254,8 @@ export const translations = {
   
   nl: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Niet zomaar een koelkast-app',
-    siteDescription: 'Holo weet wat je in de koelkast hebt, wat bijna op is en wat je vanavond kunt koken. Begin gratis op iOS.',
+    siteTitle: 'Holo Fridge — Niet zomaar een app. Een rustig systeem voor je keuken.',
+    siteDescription: 'Eén rustig systeem voor je koelkast, maaltijden en boodschappen — en voor het plan van je coach. Begin gratis op iOS en Android.',
     navGetHolo: 'Download Holo',
     heroTitle: 'Elke week een zorg minder.',
     heroSubtitle: 'Holo weet wat je in de koelkast hebt, wat bijna op is en wat je vanavond kunt koken. Niet zomaar een koelkast-app.',
@@ -1377,8 +1377,8 @@ export const translations = {
   
   sv: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Inte bara en kylskåpsapp',
-    siteDescription: 'Holo vet vad du har i kylen, vad som snart tar slut och vad du kan laga till middag. Kom igång gratis på iOS.',
+    siteTitle: 'Holo Fridge — Inte bara en app. Ett lugnt system för ditt kök.',
+    siteDescription: 'Ett lugnt system för kylskåp, måltider och inköp — och för din coachs plan. Kom igång gratis på iOS och Android.',
     navGetHolo: 'Skaffa Holo',
     heroTitle: 'En sak mindre att tänka på i vardagen.',
     heroSubtitle: 'Holo vet vad du har i kylen, vad som snart tar slut och vad du kan laga till middag. Inte bara en kylskåpsapp.',
@@ -1500,8 +1500,8 @@ export const translations = {
   
   da: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Ikke bare en køleskabsapp',
-    siteDescription: 'Holo ved, hvad du har i køleskabet, hvad der snart slipper op, og hvad du kan lave til aftensmad. Kom gratis i gang på iOS.',
+    siteTitle: 'Holo Fridge — Ikke bare en app. Et roligt system til dit køkken.',
+    siteDescription: 'Ét roligt system til køleskab, måltider og indkøb — og til din coachs plan. Kom gratis i gang på iOS og Android.',
     navGetHolo: 'Hent Holo',
     heroTitle: 'Én ting mindre at tænke på i hverdagen.',
     heroSubtitle: 'Holo ved, hvad du har i køleskabet, hvad der snart slipper op, og hvad du kan lave til aftensmad. Ikke bare en køleskabsapp.',
@@ -1623,8 +1623,8 @@ export const translations = {
   
   fi: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Ei vain jääkaappisovellus',
-    siteDescription: 'Holo tietää, mitä jääkaapissasi on, mitkä tuotteet ovat loppumassa ja mitä voisit tehdä ruoaksi. Aloita maksutta iOS-laitteella.',
+    siteTitle: 'Holo Fridge — Ei vain sovellus. Rauhallinen keittiön järjestelmä.',
+    siteDescription: 'Yksi rauhallinen järjestelmä jääkaapille, aterioille ja ostoksille — ja valmentajasi suunnitelmalle. Aloita maksutta iOS:llä ja Androidilla.',
     navGetHolo: 'Hanki Holo',
     heroTitle: 'Yksi arkinen huoli vähemmän.',
     heroSubtitle: 'Holo tietää, mitä jääkaapissasi on, mitkä tuotteet ovat loppumassa ja mitä voisit tehdä ruoaksi. Ei vain jääkaappisovellus.',
@@ -1746,8 +1746,8 @@ export const translations = {
   
   pt: {
     // Localized homepage, metadata and consent copy
-    siteTitle: 'Holo — Não é só um app de geladeira',
-    siteDescription: 'O Holo sabe o que você tem na geladeira, o que está acabando e o que preparar para o jantar. Comece grátis no iOS.',
+    siteTitle: 'Holo Fridge — Não é só um app. Um sistema calmo para a sua cozinha.',
+    siteDescription: 'Um sistema calmo para geladeira, refeições e compras — e para o plano do seu treinador. Comece grátis no iOS e Android.',
     navGetHolo: 'Baixar o Holo',
     heroTitle: 'Uma preocupação a menos na sua semana.',
     heroSubtitle: 'O Holo sabe o que você tem na geladeira, o que está acabando e o que preparar para o jantar. Não é só um app de geladeira.',

@@ -10,6 +10,7 @@ export type NavbarLabels = {
   meetHolo: string;
   advent: string;
   plans: string;
+  coach: string;
   support: string;
   getHolo: string;
   lightMode: string;
@@ -60,6 +61,7 @@ export default function NavbarClient({ locale, labels }: NavbarClientProps) {
     { href: `/${locale}#how-it-works`, label: labels.howItWorks },
     { href: `/${locale}#meet-holo`, label: labels.meetHolo },
     { href: `/${locale}#advent`, label: labels.advent },
+    { href: `/${locale}#coach`, label: labels.coach },
     { href: `/${locale}#plans`, label: labels.plans },
     { href: `/${locale}/support`, label: labels.support },
   ];

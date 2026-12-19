@@ -8,6 +8,7 @@ import SectionWrapper from "@/components/SectionWrapper";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { localeAlternates } from "@/lib/site";
+import { COMPARE_SLUGS, getCompare } from "@/lib/compare";
 
 export async function generateMetadata({
   params,
@@ -90,6 +91,25 @@ export default async function GuidesIndexPage({
                   <GuideCard guide={guide} locale={locale} />
                 </Reveal>
               ))}
+            </div>
+
+            <div className="mt-6 space-y-6">
+              {COMPARE_SLUGS.map((slug, idx) => {
+                const page = getCompare(locale).pages[slug];
+                return (
+                  <Reveal key={slug} delay={0.2 + idx * 0.08} y={14}>
+                    <Link
+                      href={`/${locale}/${slug}`}
+                      className="group block rounded-2xl border border-divider/60 dark:border-white/10 bg-white/50 dark:bg-white/5 p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-glass"
+                    >
+                      <h2 className="text-xl font-semibold text-charcoal dark:text-white group-hover:text-deepTurquoise dark:group-hover:text-glowTurquoise transition-colors">
+                        {page.title}
+                      </h2>
+                      <p className="mt-2 text-bodyGray dark:text-white/70 line-clamp-2">{page.description}</p>
+                    </Link>
+                  </Reveal>
+                );
+              })}
             </div>
           </div>
         </SectionWrapper>

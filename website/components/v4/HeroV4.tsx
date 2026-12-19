@@ -19,8 +19,11 @@ export default function HeroV4({ locale }: { locale: Locale }) {
             <br />
             <span className="v4-grad">{c.h1b}</span>
           </h1>
-          <p className="v4-lead hero-in mt-7 max-w-[540px] sm:text-[19px]" style={{ animationDelay: "160ms" }}>
-            {c.sub}
+          <p className="v4-calm hero-in mt-7 max-w-[540px]" style={{ animationDelay: "130ms" }}>
+            {c.calm}
+          </p>
+          <p className="v4-lead hero-in mt-5 max-w-[540px] sm:text-[19px]" style={{ animationDelay: "180ms" }}>
+            {c.also} {c.sub}
           </p>
           <div className="hero-in mt-10" style={{ animationDelay: "240ms" }}>
             <StorePills locale={locale} />
@@ -30,6 +33,9 @@ export default function HeroV4({ locale }: { locale: Locale }) {
           </div>
           <p className="v4-note hero-in mt-8" style={{ animationDelay: "380ms" }}>
             {c.noteFree} · <b>Standard {c.p1}</b> · <b>Premium {c.p2}</b> {c.noteMonth}
+          </p>
+          <p className="v4-note hero-in mt-2" style={{ animationDelay: "420ms" }}>
+            <a href={`/${locale}#coach`} style={{ color: "inherit", textDecoration: "none", borderBottom: "1px solid var(--v4-tq)" }}>{c.noteCoach}</a>
           </p>
         </div>
 

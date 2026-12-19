@@ -17,6 +17,7 @@ export default function Navbar({ locale }: NavbarProps) {
         meetHolo: t(locale, "navMeetHolo"),
         advent: homeV4(locale).navAdvent,
         plans: homeV4(locale).navPlans,
+        coach: homeV4(locale).navCoach,
         support: t(locale, "navSupport"),
         getHolo: t(locale, "navGetHolo"),
         lightMode: t(locale, "lightMode"),

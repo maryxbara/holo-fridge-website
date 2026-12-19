@@ -37,8 +37,8 @@ export async function generateMetadata({
     metadataBase: new URL(SITE_URL),
     title,
     description,
-    applicationName: "Holo",
-    authors: [{ name: "Holo" }],
+    applicationName: "Holo Fridge",
+    authors: [{ name: "Holo Fridge" }],
     category: "food",
     // Safari on iPhone shows the native "Open in App Store" banner
     itunes: { appId: "6760011328" },
@@ -47,7 +47,7 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       url: `${SITE_URL}/${validLocale}`,
-      siteName: "Holo",
+      siteName: "Holo Fridge",
       title,
       description,
     },

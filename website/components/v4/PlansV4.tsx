@@ -3,10 +3,12 @@ import StoreLink from "../StoreLink";
 import { APP_STORE_URL } from "@/lib/site";
 import { type Locale } from "@/lib/i18n";
 import { homeV4 } from "@/lib/home-v4";
+import { homeSystem } from "@/lib/home-system";
 
 /** Monthly plans, one price everywhere. Every plan button opens the store. */
 export default function PlansV4({ locale }: { locale: Locale }) {
   const c = homeV4(locale);
+  const s = homeSystem(locale);
   const plans = [
     { name: c.freeName, price: c.p0, month: false, items: c.freeB, cta: c.ctaFree, best: false },
     { name: "Standard", price: c.p1, month: true, items: c.stdB, cta: c.ctaStd, best: false },
@@ -29,6 +31,7 @@ export default function PlansV4({ locale }: { locale: Locale }) {
                 {p.name}
                 {p.best ? <span className="v4-tag">{c.best}</span> : null}
               </h3>
+              {i === 0 ? <p className="v4-note mt-1.5" style={{ color: "var(--v4-tq)" }}>{s.freeNote}</p> : null}
               <div className="pr">
                 {p.price}
                 {p.month ? <small> {c.perMonth}</small> : null}

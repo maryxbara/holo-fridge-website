@@ -5,6 +5,7 @@ import CookieSettingsButton from "./CookieSettingsButton";
 import { type Locale } from "@/lib/i18n";
 import { APP_STORE_URL, META_PIXEL_ID, PLAY_STORE_URL, SOCIAL_LINKS } from "@/lib/site";
 import { t } from "@/lib/translations";
+import { homeV4 } from "@/lib/home-v4";
 
 type FooterProps = {
   locale: Locale;
@@ -78,6 +79,9 @@ export default function Footer({ locale }: FooterProps) {
             ) : null}
             <a href="mailto:support@holofridge.com" className={linkClass}>
               {t(locale, "footerContact")}
+            </a>
+            <a href="https://legramcoach.com/?from=holofridge" className={linkClass} rel="noopener">
+              {homeV4(locale).footCoaches} → legramcoach.com
             </a>
           </nav>
         </Reveal>
