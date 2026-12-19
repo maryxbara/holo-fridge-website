@@ -8,7 +8,7 @@ import { homeSystem } from "@/lib/home-system";
 export default function ScanBand({ locale }: { locale: Locale }) {
   const c = homeSystem(locale);
   return (
-    <section id="scan" className="v4 v4-glow v4-glow-l relative px-5 py-24 sm:px-8 sm:py-32">
+    <section id="scan" className="v4 v4-glow v4-glow-l relative px-5 py-16 sm:px-8 sm:py-32">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-10">
         <div className="relative lg:col-span-6">
           <div className="v4-stage v4-stage-sm">

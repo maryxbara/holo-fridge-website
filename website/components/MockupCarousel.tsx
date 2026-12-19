@@ -38,7 +38,14 @@ export default function MockupCarousel({ screens }: { screens: Screen[] }) {
       lastWritten = el.scrollLeft;
     };
     recenter();
-    window.addEventListener("resize", recenter);
+    // Phones fire resize while the browser bars move; only a new width needs a recentre.
+    let lastWidth = window.innerWidth;
+    const onResize = () => {
+      if (window.innerWidth === lastWidth) return;
+      lastWidth = window.innerWidth;
+      recenter();
+    };
+    window.addEventListener("resize", onResize);
 
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     let raf = 0;
@@ -94,7 +101,7 @@ export default function MockupCarousel({ screens }: { screens: Screen[] }) {
       cancelAnimationFrame(raf);
       io.disconnect();
       track.style.transform = "";
-      window.removeEventListener("resize", recenter);
+      window.removeEventListener("resize", onResize);
       for (const evt of ["pointerdown", "touchstart", "wheel", "keydown"]) {
         el.removeEventListener(evt, hold);
       }

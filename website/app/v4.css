@@ -368,3 +368,16 @@
 @media (prefers-reduced-motion: reduce) {
   .v4-day-aura, .v4-day-ring, .v4-day-holo img, .v4-day-chip { animation: none; }
 }
+
+/* ── Phones (19 Dec 2026): the system tiles two by two, calmer spacing, smaller phones in Two sides ── */
+@media (max-width: 639px) {
+  .v4-sys-panel { padding: 16px 12px 104px; border-radius: 30px; }
+  .v4-sys-panel .v4-glass-tile { padding: 16px 14px 18px; border-radius: 20px; }
+  .v4-sys-panel .v4-tile-n { top: 16px; right: 14px; font-size: 10px; letter-spacing: .14em; }
+  .v4-sys-panel .v4-gc-ti { width: 34px; height: 34px; border-radius: 11px; }
+  .v4-sys-panel .v4-gc-ti svg { width: 17px; height: 17px; }
+  .v4-sys-panel .v4-glass-tile p.text-\[22px\] { margin-top: 12px; font-size: 17px; line-height: 1.25; }
+  .v4-sys-panel .v4-glass-tile .v4-lead { margin-top: 4px; font-size: 13px !important; line-height: 1.45; }
+  .v4-two-phone > .v4-phone { width: 200px; }
+  .v4-two-phone { margin-top: 18px; padding-bottom: 36px; }
+}

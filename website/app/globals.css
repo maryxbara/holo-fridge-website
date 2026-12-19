@@ -591,3 +591,25 @@
     display: none;
   }
 }
+
+/* Phones and tablets (19 Dec 2026): nothing can push the page sideways, and the
+ * background no longer repaints or slides while the browser bars move. The
+ * gradients sit on one fixed layer sized to the largest viewport (100lvh). */
+html, body { overflow-x: clip; }
+@supports not (overflow: clip) { body { overflow-x: hidden; } }
+body { background-image: none; background-attachment: scroll; min-height: 100vh; min-height: 100svh; }
+body::before {
+  content: ""; position: fixed; left: 0; top: 0; width: 100%; height: 100vh; height: 100lvh;
+  z-index: -1; pointer-events: none; background-repeat: no-repeat;
+  background-image:
+    radial-gradient(1100px 700px at 88% -10%, rgba(166, 245, 232, 0.45), transparent 60%),
+    radial-gradient(900px 600px at -10% 30%, rgba(166, 245, 232, 0.18), transparent 60%),
+    linear-gradient(180deg, #f8fcff 0%, #ecf5f7 50%, #f5f7fa 100%);
+}
+.dark body::before {
+  background-image:
+    radial-gradient(620px 620px at 82% 4%, rgba(168, 148, 62, 0.42), transparent 62%),
+    radial-gradient(700px 700px at 6% 96%, rgba(22, 92, 88, 0.38), transparent 64%),
+    radial-gradient(900px 700px at 50% 50%, rgba(14, 26, 26, 0.5), transparent 70%),
+    linear-gradient(180deg, #000000 0%, #050706 50%, #000000 100%);
+}

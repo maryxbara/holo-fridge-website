@@ -16,7 +16,7 @@ const ICONS: JSX.Element[] = [
 export default function SystemPillars({ locale }: { locale: Locale }) {
   const c = homeSystem(locale);
   return (
-    <section id="system" className="v4 v4-glow relative px-5 py-24 sm:px-8 sm:py-32">
+    <section id="system" className="v4 v4-glow relative px-5 py-16 sm:px-8 sm:py-32">
       <div className="mx-auto max-w-6xl text-center">
         <Reveal y={14}><p className="v4-kick center">{c.pilK}</p></Reveal>
         <Reveal delay={0.08} y={18}>
@@ -27,7 +27,7 @@ export default function SystemPillars({ locale }: { locale: Locale }) {
       <Reveal delay={0.18} y={22} className="mx-auto mt-14 max-w-6xl">
         <div className="v4-adv v4-sys-panel">
           <span className="v4-sys-orbit" aria-hidden />
-          <div className="relative grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="relative grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
             {c.pillars.map(([name, line], i) => (
               <Reveal key={name} delay={0.08 + i * 0.07} y={22} className="h-full">
               <div className="v4-glass-tile h-full">

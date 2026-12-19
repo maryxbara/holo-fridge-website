@@ -25,7 +25,7 @@ function figures(proof: string[]): [string, string][] {
 export default function DayBand({ locale }: { locale: Locale }) {
   const c = homeSystem(locale);
   return (
-    <section className="v4 v4-glow relative px-5 py-24 sm:px-8 sm:py-28">
+    <section className="v4 v4-glow relative px-5 py-16 sm:px-8 sm:py-28">
       <div className="mx-auto max-w-6xl text-center">
         <Reveal y={14}><p className="v4-kick center">{c.dayK}</p></Reveal>
         <Reveal delay={0.08} y={18}>

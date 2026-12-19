@@ -20,10 +20,13 @@ export default function StripMotion({ children }: { children: ReactNode }) {
       return;
     }
     let raf = 0;
+    // On phones the browser bars change innerHeight while scrolling; measuring it each frame
+    // made the screens jump. Keep one height and refresh it only when the width changes.
+    let vh = window.innerHeight || 1;
+    let vw = window.innerWidth;
     const tick = () => {
       raf = 0;
       const r = el.getBoundingClientRect();
-      const vh = window.innerHeight || 1;
       // arrival: 0 when the strip's top touches the bottom of the screen, 1 when its middle reaches 58% of the screen
       const start = vh;
       const end = vh * 0.58 - r.height / 2;
@@ -34,12 +37,16 @@ export default function StripMotion({ children }: { children: ReactNode }) {
       el.style.setProperty("--t", t.toFixed(3));
     };
     const on = () => { if (!raf) raf = requestAnimationFrame(tick); };
+    const onResize = () => {
+      if (window.innerWidth !== vw) { vw = window.innerWidth; vh = window.innerHeight || 1; }
+      on();
+    };
     tick();
     window.addEventListener("scroll", on, { passive: true });
-    window.addEventListener("resize", on);
+    window.addEventListener("resize", onResize);
     return () => {
       window.removeEventListener("scroll", on);
-      window.removeEventListener("resize", on);
+      window.removeEventListener("resize", onResize);
       cancelAnimationFrame(raf);
     };
   }, []);

@@ -10,7 +10,7 @@ import { homeSystem } from "@/lib/home-system";
 export default function TwoSides({ locale }: { locale: Locale }) {
   const c = homeSystem(locale);
   return (
-    <section id="two-sides" className="v4 v4-glow relative px-5 py-24 sm:px-8 sm:py-32">
+    <section id="two-sides" className="v4 v4-glow relative px-5 py-16 sm:px-8 sm:py-32">
       <div className="mx-auto max-w-6xl text-center">
         <Reveal y={14}><p className="v4-kick center">{c.twoK}</p></Reveal>
         <Reveal delay={0.08} y={18}>
