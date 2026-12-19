@@ -1,0 +1,93 @@
+import type { CompareLocale } from "@/lib/compare";
+
+export const compare: CompareLocale = {
+  vocab: {
+    kicker: "Comparison",
+    updated: "Updated",
+    disclosure: "We make Holo Fridge, so read this with that in mind. Details about other apps come only from the sources listed below.",
+    asOf: "Competitor details as of December 2026, from the sources below.",
+    pricesNote: "Holo Fridge prices are the monthly eurozone prices from holofridge.com; your store shows the price for your country. Other apps’ prices are as listed in the sources, in US dollars.",
+    sources: "Sources",
+    questions: "Questions",
+    cta: "Download Holo Fridge",
+    more: "More comparisons",
+    home: "Home",
+    rows: {
+      focus: "Built around",
+      free: "Free version",
+      paid: "Paid plans",
+      ads: "Ads",
+      expiry: "Expiry reminders",
+      ai: "AI features",
+      platforms: "Platforms",
+    },
+    v: {
+      no: "No",
+      na: "Not in our sources",
+      iosAndroid: "iPhone and Android",
+      holoFocus: "Your fridge: what you have, what ends first, what to cook",
+      holoFree: "Yes, no ads: up to 10 items with expiry reminders, recipes from what you have, a shopping list",
+      holoPaid: "Standard €2.49 / month · Premium €4.99 / month",
+      holoExpiry: "On every plan, free included",
+      holoAi: "Premium only: fridge, receipt and barcode scans, Holo AI chat, AI recipes",
+      samsungFocus: "Recipes and meal planning",
+      samsungFree: "Yes, with ads",
+      samsungPaid: "Plus $6.99 / month",
+      samsungAds: "On the free version",
+      nowasteFocus: "Food inventory and expiry dates",
+      nowastePaid: "Pro $6.99 / year",
+      kitchenpalFocus: "Kitchen and pantry inventory",
+      kitchenpalFree: "Free up to 100 items",
+    },
+  },
+  pages: {
+    "best-fridge-app": {
+      metaTitle: "The best fridge app in 2026, compared honestly",
+      title: "The best fridge app, compared calmly",
+      description: "Holo Fridge, Samsung Food, NoWaste and KitchenPal side by side: what each is built around, what is free and what it costs. Sources cited, as of December 2026.",
+      short: "The best fridge app",
+      intro: [
+        "A fridge app should do one thing well: tell you what you have before it goes to waste. Here is how four well-known options compare.",
+      ],
+      tableCaption: "Fridge apps at a glance",
+      faq: [
+        { q: "What is the best fridge app?", a: "It depends on what you need. If you want to know what is in your fridge and what ends first, Holo Fridge and NoWaste are built around that. If you mostly plan meals from recipes, Samsung Food is built around meal planning." },
+        { q: "Is there a free fridge app without ads?", a: "Holo Fridge is free to start and has no ads: up to 10 items with expiry reminders, recipes from what you have and a shopping list. According to our sources, the free version of Samsung Food shows ads." },
+        { q: "How much do fridge apps cost?", a: "As of December 2026: Holo Fridge Standard is €2.49 and Premium €4.99 a month; Samsung Food Plus is $6.99 a month; NoWaste Pro is $6.99 a year; KitchenPal is free up to 100 items. Store prices vary by country." },
+      ],
+      closing: "Holo Fridge is free to start on iPhone and Android.",
+    },
+    "food-expiry-tracker": {
+      metaTitle: "Food expiry tracker apps, compared honestly",
+      title: "Food expiry tracker apps, side by side",
+      description: "How Holo Fridge, NoWaste and KitchenPal keep track of what you have and when it expires, what is free and what it costs. Sources cited, as of December 2026.",
+      short: "Food expiry trackers",
+      intro: [
+        "An expiry tracker earns its place when it reminds you before food goes off, not after. Here are three apps that keep a list of what you have.",
+      ],
+      tableCaption: "Expiry trackers at a glance",
+      faq: [
+        { q: "How does a food expiry tracker work?", a: "You add what you buy with its date. The app keeps the list and reminds you before something expires. In Holo Fridge, expiry dates and reminders are on every plan, free included." },
+        { q: "Is there a free food expiry tracker?", a: "Holo Fridge is free for up to 10 items with reminders. Our sources list KitchenPal as free up to 100 items, and NoWaste Pro at $6.99 a year." },
+        { q: "Can the app tell me what to cook with food that expires soon?", a: "Holo Fridge suggests recipes from what you have, so what ends first is used first. Scans and AI recipes are part of Premium." },
+      ],
+      closing: "Holo Fridge reminds you before food goes off. Free to start on iPhone and Android.",
+    },
+    "holo-vs-samsung-food": {
+      metaTitle: "Holo Fridge vs Samsung Food, compared honestly",
+      title: "Holo Fridge vs Samsung Food",
+      description: "Two different starting points: Holo Fridge begins with what is in your fridge, Samsung Food with recipes and meal planning. Plans, prices and ads compared, as of December 2026.",
+      short: "Holo Fridge vs Samsung Food",
+      intro: [
+        "Samsung Food is built around recipes and meal planning. Holo Fridge starts from your fridge: what you have, what ends first and what to cook tonight.",
+      ],
+      tableCaption: "Holo Fridge and Samsung Food at a glance",
+      faq: [
+        { q: "Is Samsung Food free?", a: "According to our sources, Samsung Food has a free version with ads and a Plus plan at $6.99 a month." },
+        { q: "What is the difference between Holo Fridge and Samsung Food?", a: "Samsung Food centres on recipes and meal plans. Holo Fridge centres on your fridge: expiry reminders, recipes from what you have and a shopping list, with no ads." },
+        { q: "Which one costs less?", a: "Holo Fridge Standard is €2.49 and Premium €4.99 a month in the eurozone; Samsung Food Plus is listed at $6.99 a month. The currencies differ and store prices vary by country, so check your store." },
+      ],
+      closing: "Holo Fridge is free to start on iPhone and Android, with no ads.",
+    },
+  },
+};
