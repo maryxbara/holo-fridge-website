@@ -75,7 +75,7 @@ export default function NavbarClient({ locale, labels }: NavbarClientProps) {
   }, []);
 
   const linkClass =
-    "whitespace-nowrap rounded-full px-3.5 py-2 text-sm font-medium text-charcoal/80 transition-colors hover:text-charcoal dark:text-pearl1/80 dark:hover:text-pearl1 lg:px-4";
+    "whitespace-nowrap rounded-full px-3.5 py-2 text-sm font-medium text-charcoal/80 transition-colors hover:text-charcoal dark:text-pearl1/80 dark:hover:text-pearl1 lg:px-2.5 xl:px-4";
 
   return (
     <header className="pointer-events-none fixed inset-x-0 top-0 z-50 flex justify-center px-3 sm:px-6">
@@ -83,7 +83,7 @@ export default function NavbarClient({ locale, labels }: NavbarClientProps) {
           crisply in the gap over the nav while scrolling (phones especially). */}
       <div aria-hidden className={`nav-veil ${scrolled ? "on" : ""}`} />
       <div
-        className={`nav-in pointer-events-auto mt-4 flex w-full max-w-5xl items-center justify-between gap-4 rounded-full px-3 py-2 transition-all duration-500 sm:px-4 ${
+        className={`nav-in pointer-events-auto mt-4 flex w-full max-w-6xl items-center justify-between gap-4 rounded-full px-3 py-2 transition-all duration-500 sm:px-4 ${
           scrolled ? "glass-strong" : "border border-transparent bg-white/0 shadow-none"
         }`}
       >
@@ -167,7 +167,7 @@ export default function NavbarClient({ locale, labels }: NavbarClientProps) {
           {/* CTA */}
           <a
             href={CTA.href}
-            className="glass-dark hidden rounded-full px-4 py-2 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 lg:inline-flex"
+            className="glass-dark hidden shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 lg:inline-flex"
           >
             {CTA.label}
           </a>
