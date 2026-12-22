@@ -381,3 +381,26 @@
   .v4-two-phone > .v4-phone { width: 200px; }
   .v4-two-phone { margin-top: 18px; padding-bottom: 36px; }
 }
+
+/* Smooth scroll (22 Dec 2026, Mariia: "very sticking in scroll").
+   The jank came from glass tiles: backdrop-filter blur(26px) saturate re-blurs everything behind
+   them on every frame, and their endless sweep/glow loops forced that re-blur even when nothing
+   moved. Fix: lighter glass, no endless loops inside glass, no leftover filters/will-change,
+   and off-screen sections are skipped by the browser. The look stays the same at rest. */
+.v4-gc, .v4-glass-tile, .v4-two, .v4-proof-pill { -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.v4-card, .v4-plan { -webkit-backdrop-filter: none; backdrop-filter: none; }
+.v4-glass-tile::after, .v4-proof-pill::after, .v4-gc::after { animation: none; display: none; }
+.v4-glass-tile .v4-gc-ti, .v4-glass-tile .v4-grad { animation: none; }
+.lux.lux-in { will-change: auto; }
+.lux.lux-in.lux-still, .lux.lux-in { filter: none; }
+.v4-snow i { filter: none; }
+.v4-day-aura { filter: none; }
+main > section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+@media (hover: none), (max-width: 900px) {
+  .v4-gc, .v4-glass-tile, .v4-two, .v4-proof-pill, .nav-veil { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .v4-gc, .v4-glass-tile, .v4-two, .v4-proof-pill { background: linear-gradient(135deg, rgba(255,255,255,.9), rgba(255,255,255,.7)); }
+  .dark .v4-gc, .dark .v4-glass-tile, .dark .v4-two, .dark .v4-proof-pill { background: linear-gradient(135deg, rgba(30,38,37,.92), rgba(16,21,21,.9)); }
+  .v4-snow { display: none; }
+  .v4-gc-a, .v4-gc-b, .v4-day-r1, .v4-day-r2, .v4-day-chip, .v4-day-holo img, .v4-two-link::before, .v4-two-link::after { animation: none; }
+  .v4-strip-motion .v4-strip-m { filter: none; will-change: transform, opacity; }
+}
