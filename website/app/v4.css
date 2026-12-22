@@ -395,7 +395,8 @@
 .lux.lux-in.lux-still, .lux.lux-in { filter: none; }
 .v4-snow i { filter: none; }
 .v4-day-aura { filter: none; }
-main > section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+/* content-visibility removed (22 Dec 2026): it clipped each section's glow at the section edge and
+   left a hard horizontal cut between bands. Sections paint freely again. */
 @media (hover: none), (max-width: 900px) {
   .v4-gc, .v4-glass-tile, .v4-two, .v4-proof-pill, .nav-veil { -webkit-backdrop-filter: none; backdrop-filter: none; }
   .v4-gc, .v4-glass-tile, .v4-two, .v4-proof-pill { background: linear-gradient(135deg, rgba(255,255,255,.9), rgba(255,255,255,.7)); }
@@ -403,4 +404,13 @@ main > section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
   .v4-snow { display: none; }
   .v4-gc-a, .v4-gc-b, .v4-day-r1, .v4-day-r2, .v4-day-chip, .v4-day-holo img, .v4-two-link::before, .v4-two-link::after { animation: none; }
   .v4-strip-motion .v4-strip-m { filter: none; will-change: transform, opacity; }
+}
+
+/* Phones (22 Dec 2026): every scan line reads the same — name on top, what it does underneath,
+   both aligned after the dot (before, short lines stayed on one row and long ones broke under the dot). */
+@media (max-width: 640px) {
+  .v4-scan-list p { display: grid; grid-template-columns: auto 1fr; column-gap: 6px; row-gap: 4px; align-items: center; font-size: 18px; }
+  .v4-scan-list p > b { grid-column: 2; }
+  .v4-scan-list p > span:not(.v4-scan-dot) { grid-column: 2; font-size: 16px; line-height: 1.45; }
+  .v4-scan-list .v4-scan-dot { grid-row: 1; grid-column: 1; }
 }
