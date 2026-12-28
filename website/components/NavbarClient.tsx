@@ -8,7 +8,6 @@ import { type Locale, locales } from "@/lib/i18n";
 export type NavbarLabels = {
   howItWorks: string;
   meetHolo: string;
-  advent: string;
   plans: string;
   coach: string;
   support: string;
@@ -60,7 +59,6 @@ export default function NavbarClient({ locale, labels }: NavbarClientProps) {
   const NAV_LINKS = [
     { href: `/${locale}#how-it-works`, label: labels.howItWorks },
     { href: `/${locale}#meet-holo`, label: labels.meetHolo },
-    { href: `/${locale}#advent`, label: labels.advent },
     { href: `/${locale}#two-sides`, label: labels.coach },
     { href: `/${locale}#plans`, label: labels.plans },
     { href: `/${locale}/support`, label: labels.support },
